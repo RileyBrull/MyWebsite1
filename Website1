@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Second Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 50px;
+      background-color: #f0f0f0;
+    }
+    h1 {
+      color: #333;
+    }
+    a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <h1>Job Displacement and AI Privacy Concerns</h1>
+  <p>AI and automated technologies are rapidly replacing human workers in various industries, such as manufacturing, transportation, and customer service. This job displacement raises significant concerns for the economy and society. Many workers are losing their jobs, and although some new opportunities are emerging, they often require entirely different skill sets. Unfortunately, retraining programs don't always happen because it’s more efficient to implement AI systems than retrain human workers.
+
+Another major concern with AI advancements is privacy. AI systems often rely on large amounts of data to function effectively, which can include sensitive personal information. This raises the risk of privacy violations, particularly if AI is used for surveillance. There are growing concerns about AI tracking individual behavior without consent, leading to potential misuse of personal data.
+
+As AI becomes more advanced, these issues—job displacement and privacy risks—need careful consideration to ensure the technology is used responsibly and ethically. The balance between technological progress and the protection of human rights and privacy is crucial.</p>
+
+  </ul>
+</body>
+</html>
